@@ -91,10 +91,6 @@
 
 ###
 
-<div align="left">
-  <img src="https://streak-stats.demolab.com?user=aishuarya&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</div>
-
 ###
 
 <h3 align="left">✨ My Philosophy</h3>
