@@ -81,16 +81,6 @@
 
 ###
 
-<h3 align="left">📊 GitHub Statistics</h3>
-
-<div align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=aishuarya&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="GitHub Stats"/>
-  &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aishuarya&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages"/>
-</div>
-
-###
-
 ###
 
 <h3 align="left">✨ My Philosophy</h3>
